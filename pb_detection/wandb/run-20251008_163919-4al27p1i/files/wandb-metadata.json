@@ -1,0 +1,58 @@
+{
+  "os":  "macOS-26.1-arm64-arm-64bit",
+  "python":  "CPython 3.9.6",
+  "startedAt":  "2025-10-08T08:39:19.606051Z",
+  "args":  [
+    "--workers",
+    "8",
+    "--device",
+    "cpu",
+    "--batch-size",
+    "8",
+    "--data",
+    "data/molecule.yaml",
+    "--img",
+    "128",
+    "128",
+    "--cfg",
+    "training/yolov7.yaml",
+    "--weights",
+    "yolov7_training.pt",
+    "--name",
+    "molecule625",
+    "--hyp",
+    "data/hyp.scratch.custom.yaml"
+  ],
+  "program":  "/Users/camic.a/PB-scope-detection-2/pb_detection/train.py",
+  "codePath":  "pb_detection/train.py",
+  "codePathLocal":  "train.py",
+  "git":  {
+    "remote":  "https://github.com/catastrxphic/PB-scope-detection.git",
+    "commit":  "4a4f1f1d7dd1eefe7d5d529d259caebc1509dc7e"
+  },
+  "email":  "mcamilacoa@gmail.com",
+  "root":  "/Users/camic.a/PB-scope-detection-2/pb_detection",
+  "host":  "Cami-7.local",
+  "executable":  "/Users/camic.a/PB-scope-detection-2/.venv/bin/python",
+  "cpu_count":  12,
+  "cpu_count_logical":  12,
+  "disk":  {
+    "/":  {
+      "total":  "994631127040",
+      "used":  "370343071744"
+    }
+  },
+  "memory":  {
+    "total":  "19327352832"
+  },
+  "apple":  {
+    "name":  "Apple M3 Pro",
+    "ecpuCores":  6,
+    "pcpuCores":  6,
+    "gpuCores":  18,
+    "memoryGb":  18,
+    "swapTotalBytes":  "4294967296",
+    "ramTotalBytes":  "19327352832"
+  },
+  "writerId":  "ge1mfqn5ekx0oaqoagsym2asfgtgh1fo"
+}

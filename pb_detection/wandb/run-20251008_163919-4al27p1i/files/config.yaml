@@ -1,0 +1,268 @@
+_wandb:
+    value:
+        cli_version: 0.22.2
+        e:
+            ge1mfqn5ekx0oaqoagsym2asfgtgh1fo:
+                apple:
+                    ecpuCores: 6
+                    gpuCores: 18
+                    memoryGb: 18
+                    name: Apple M3 Pro
+                    pcpuCores: 6
+                    ramTotalBytes: "19327352832"
+                    swapTotalBytes: "4294967296"
+                args:
+                    - --workers
+                    - "8"
+                    - --device
+                    - cpu
+                    - --batch-size
+                    - "8"
+                    - --data
+                    - data/molecule.yaml
+                    - --img
+                    - "128"
+                    - "128"
+                    - --cfg
+                    - training/yolov7.yaml
+                    - --weights
+                    - yolov7_training.pt
+                    - --name
+                    - molecule625
+                    - --hyp
+                    - data/hyp.scratch.custom.yaml
+                codePath: pb_detection/train.py
+                codePathLocal: train.py
+                cpu_count: 12
+                cpu_count_logical: 12
+                disk:
+                    /:
+                        total: "994631127040"
+                        used: "370343071744"
+                email: mcamilacoa@gmail.com
+                executable: /Users/camic.a/PB-scope-detection-2/.venv/bin/python
+                git:
+                    commit: 4a4f1f1d7dd1eefe7d5d529d259caebc1509dc7e
+                    remote: https://github.com/catastrxphic/PB-scope-detection.git
+                host: Cami-7.local
+                memory:
+                    total: "19327352832"
+                os: macOS-26.1-arm64-arm-64bit
+                program: /Users/camic.a/PB-scope-detection-2/pb_detection/train.py
+                python: CPython 3.9.6
+                root: /Users/camic.a/PB-scope-detection-2/pb_detection
+                startedAt: "2025-10-08T08:39:19.606051Z"
+                writerId: ge1mfqn5ekx0oaqoagsym2asfgtgh1fo
+        m: []
+        python_version: 3.9.6
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 13
+                - 16
+                - 19
+            "4": 3.9.6
+            "5": 0.22.2
+            "12": 0.22.2
+            "13": darwin-arm64
+adam:
+    value: false
+artifact_alias:
+    value: latest
+batch_size:
+    value: 8
+bbox_interval:
+    value: -1
+bucket:
+    value: ""
+cache_images:
+    value: false
+cfg:
+    value: ./cfg/training/yolov7.yaml
+data:
+    value: data/molecule.yaml
+data_dict:
+    value:
+        names:
+            - particle
+        nc: 1
+        test: ./molecule/test.txt
+        train: /home/sdx/yolov7-main/dataset3/train/images
+        val: /home/sdx/yolov7-main/dataset3/val/images
+device:
+    value: cpu
+entity:
+    value: null
+epochs:
+    value: 300
+evolve:
+    value: false
+exist_ok:
+    value: false
+freeze:
+    value:
+        - 0
+global_rank:
+    value: -1
+hyp:
+    value:
+        anchor_t: 4
+        box: 0.05
+        cls: 0.3
+        cls_pw: 1
+        copy_paste: 0
+        degrees: 0
+        fl_gamma: 0
+        fliplr: 0.5
+        flipud: 0
+        hsv_h: 0.015
+        hsv_s: 0.7
+        hsv_v: 0.4
+        iou_t: 0.2
+        loss_ota: 1
+        lr0: 0.01
+        lrf: 0.1
+        mixup: 0
+        momentum: 0.937
+        mosaic: 1
+        obj: 0.7
+        obj_pw: 1
+        paste_in: 0
+        perspective: 0
+        scale: 0.5
+        shear: 0
+        translate: 0.2
+        warmup_bias_lr: 0.1
+        warmup_epochs: 3
+        warmup_momentum: 0.8
+        weight_decay: 0.0005
+image_weights:
+    value: false
+img_size:
+    value:
+        - 128
+        - 128
+label_smoothing:
+    value: 0
+linear_lr:
+    value: false
+local_rank:
+    value: -1
+multi_scale:
+    value: false
+name:
+    value: molecule625
+noautoanchor:
+    value: false
+nosave:
+    value: false
+notest:
+    value: false
+opt:
+    value:
+        adam: false
+        artifact_alias: latest
+        batch_size: 8
+        bbox_interval: -1
+        bucket: ""
+        cache_images: false
+        cfg: ./cfg/training/yolov7.yaml
+        data: data/molecule.yaml
+        device: cpu
+        entity: null
+        epochs: 300
+        evolve: false
+        exist_ok: false
+        freeze:
+            - 0
+        global_rank: -1
+        hyp:
+            anchor_t: 4
+            box: 0.05
+            cls: 0.3
+            cls_pw: 1
+            copy_paste: 0
+            degrees: 0
+            fl_gamma: 0
+            fliplr: 0.5
+            flipud: 0
+            hsv_h: 0.015
+            hsv_s: 0.7
+            hsv_v: 0.4
+            iou_t: 0.2
+            loss_ota: 1
+            lr0: 0.01
+            lrf: 0.1
+            mixup: 0
+            momentum: 0.937
+            mosaic: 1
+            obj: 0.7
+            obj_pw: 1
+            paste_in: 0
+            perspective: 0
+            scale: 0.5
+            shear: 0
+            translate: 0.2
+            warmup_bias_lr: 0.1
+            warmup_epochs: 3
+            warmup_momentum: 0.8
+            weight_decay: 0.0005
+        image_weights: false
+        img_size:
+            - 128
+            - 128
+        label_smoothing: 0
+        linear_lr: false
+        local_rank: -1
+        multi_scale: false
+        name: molecule625
+        noautoanchor: false
+        nosave: false
+        notest: false
+        project: runs/train
+        quad: false
+        rect: false
+        resume: false
+        save_dir: runs/train/molecule6254
+        save_period: -1
+        single_cls: false
+        sync_bn: false
+        total_batch_size: 8
+        upload_dataset: false
+        v5_metric: false
+        weights: yolov7_training.pt
+        workers: 8
+        world_size: 1
+project:
+    value: runs/train
+quad:
+    value: false
+rect:
+    value: false
+resume:
+    value: false
+save_dir:
+    value: runs/train/molecule6254
+save_period:
+    value: -1
+single_cls:
+    value: false
+sync_bn:
+    value: false
+total_batch_size:
+    value: 8
+upload_dataset:
+    value: false
+v5_metric:
+    value: false
+weights:
+    value: yolov7_training.pt
+workers:
+    value: 8
+world_size:
+    value: 1
